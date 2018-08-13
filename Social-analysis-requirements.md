@@ -11,12 +11,12 @@ Initially this project will cover the analysis of the big data of twitter data, 
 User can search using hashtag, user mention or keyword. 
 Eg. #qatar , @TamimBinHamad ‏ or “Qatar siege” as a keyword
 
-    •** Time period**
+  * **Time period**
 By default we will return results for past week, but the user has the privilege to choose the period of time he wants to see the results for.
 So we have 2 date pickers fields From and To.. 
 
 
-    •** Histogram**
+   * ** Histogram**
 User expects to see the histogram for the search results per days/weeks.
 
     **• Total of posts**
