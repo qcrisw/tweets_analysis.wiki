@@ -128,7 +128,7 @@ This feature will allow the user to know the source of the tweet, whether the us
 
 
 
-## User requirements
+## User requirements to be reviewed and approved
 
-![Initial, revised requiements](https://imgur.com/a/wdkrg4H)
+![Initial, revised requiements](https://image.ibb.co/hzCTLp/Screenshot_from_2018_08_13_09_55_28.png)
 
