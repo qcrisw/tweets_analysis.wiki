@@ -126,3 +126,9 @@ This feature will allow the user to know the source of the tweet, whether the us
 * **Share of posts**
 	This feature allows the user to know percentages of posts, how many posts are 	original, retweets or replies.
 
+
+
+## User requirements
+
+![Initial, revised requiements](https://ibb.co/gxUm6U)
+
