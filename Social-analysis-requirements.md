@@ -7,30 +7,30 @@ Initially this project will cover the analysis of the big data of twitter data, 
 
 ## User interfaces analysis:
 
-    • ### Search field
+    • **Search field**
 User can search using hashtag, user mention or keyword. 
 Eg. #qatar , @TamimBinHamad ‏ or “Qatar siege” as a keyword
 
-    • ### Time period
+    •** Time period**
 By default we will return results for past week, but the user has the privilege to choose the period of time he wants to see the results for.
 So we have 2 date pickers fields From and To.. 
 
 
-    • Histogram
+    •** Histogram**
 User expects to see the histogram for the search results per days/weeks.
 
-    • Total of posts
+    **• Total of posts**
 Displaying total number of posts (replies and retweets) related to the search criteria. 
     • Total number or original post and retweets if it has retweets
     • for replies if it has hashtag then count it, if no then no. 
 
 
-    • Total of users engaged
+  **  • Total of users engaged**
 We need to count the total number of all users who tweet with this hashtag, keyword or user mention, all users who reply to this tweet and all users who retweet this post.
 The total number of these users will be the engaged users.
 
 
-    • Total of users mentions
+**    • Total of users mentions**
 we need to count all users mentions within the posts for all search results. 
 Eg.
 
