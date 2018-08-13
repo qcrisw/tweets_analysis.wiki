@@ -7,7 +7,7 @@ Initially this project will cover the analysis of the big data of twitter data, 
 
 ## User interfaces analysis:
 
-    * **Search field **
+   **Search field**
 User can search using hashtag, user mention or keyword. 
 Eg. #qatar , @TamimBinHamad ‏ or “Qatar siege” as a keyword
 
