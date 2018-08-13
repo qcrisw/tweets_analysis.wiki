@@ -16,38 +16,38 @@ By default we will return results for past week, but the user has the privilege 
 So we have 2 date pickers fields From and To.. 
 
 
-   * ** Histogram**
+  ** Histogram**
 User expects to see the histogram for the search results per days/weeks.
 
-    **• Total of posts**
+  **Total of posts**
 Displaying total number of posts (replies and retweets) related to the search criteria. 
     • Total number or original post and retweets if it has retweets
     • for replies if it has hashtag then count it, if no then no. 
 
 
-  **  • Total of users engaged**
+  **Total of users engaged**
 We need to count the total number of all users who tweet with this hashtag, keyword or user mention, all users who reply to this tweet and all users who retweet this post.
 The total number of these users will be the engaged users.
 
 
-**    • Total of users mentions**
+** Total of users mentions**
 we need to count all users mentions within the posts for all search results. 
 Eg.
 
            for user mention “@tamimBinHamad “ search filter we should count 2 users mentions here. 
 
-    • Total of links  (done in bg)
+  ** Total of links  (done in bg)**
 Count all urls appear in (original posts, replies and retweeted)  related to specific search filter
           count =  original posts + retweets + replies if they repeat the link
 
-    • Total of retweets
+  **  Total of retweets**
 Count all retweeted posts for specific search filter.. 
 	Eg. if user look for #qatar then we should go for all posts with #qatar, and count the 	retweeted posts for  this hashtag for all posts. 
 
-    • Reach
+ **    Reach**
 Count the reach of this hashtag, user mention, or keyword for specific period and display the number of it.
 
-    • Top posts
+   ** Top posts**
 Show top 5 posts that have the biggest retweet, display user name, image, text of the tweet, total number of retweet and the date of post.  User can click on link to view all posts related to this search result.
 
     • All posts
