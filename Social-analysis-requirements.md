@@ -16,7 +16,7 @@ By default we will return results for past week, but the user has the privilege 
 So we have 2 date pickers fields From and To.. 
 
 
-  ** Histogram **
+**Histogram**
 User expects to see the histogram for the search results per days/weeks.
 
   **Total of posts**
