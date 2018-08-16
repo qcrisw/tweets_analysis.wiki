@@ -1,0 +1,1 @@
+![System architecture design](https://imgur.com/JVs3czW)
