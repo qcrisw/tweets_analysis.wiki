@@ -32,6 +32,11 @@ Also it's responsible to connect to twitter APIs to get the latest data for retw
 ## User interfaces
 This is where the end user interact, it provides a search field to let the user search for specific hashtag, user mention or keyword and then launch APIs to get the results for this search filter. This interface should be interactive and quick as much as we could. 
 
+# Physical view
+The end user basically interact with user interfaces. He search for keywords and expect the interfaces to show him results directly. In some cases the user needs to come back and search for same keyword in the dashboard again after couple of hours.. 
+
+# logical views
+To be continued...
 
 # Technologies 
 * Tweets crawlers: Written in Python
@@ -42,9 +47,18 @@ This is where the end user interact, it provides a search field to let the user 
 * APIs: Node js, Express framework
 * User interfaces: html5, CSS3, Bootstrap, jQuery
 
+
+
 # Software team
+
+* Hussam: Technical lead
+* Ummar: Project manager
 * Khalid: Tweets crawlers, message queue and mange the database
 * Fadel: Server annotators and database 
 * Alaa: APIs and user interfaces
-* Hussam: Technical lead
-* Ummar: Project manager
+
+# loggin technology
+To be continued...
+
+# User stories
+To be continued...
