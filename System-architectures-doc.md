@@ -33,7 +33,7 @@ Also it's responsible to connect to twitter APIs to get the latest data for retw
 This is where the end user interact, it provides a search field to let the user search for specific hashtag, user mention or keyword and then launch APIs to get the results for this search filter. This interface should be interactive and quick as much as we could. 
 
 
-# Tools 
+# Technologies 
 * Tweets crawlers: Written in Python
 * Message Queue: We use Redis
 * Server Annotators: Written in Java using Apache thrift
@@ -46,3 +46,5 @@ This is where the end user interact, it provides a search field to let the user 
 * Khalid: Tweets crawlers, message queue and mange the database
 * Fadel: Server annotators and database 
 * Alaa: APIs and user interfaces
+* Hussam: Technical lead
+* Ummar: Project manager
