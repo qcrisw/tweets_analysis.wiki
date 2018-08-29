@@ -1,3 +1,8 @@
+Version: 0.1
+
+## Stockholders:
+* Dr Kareem Darwish
+* Dr Mohammed Mokbel
 
 ## Purpose:
 Building an interactive web-based application that enable users to search in various type of data and see the  analysis in a friendly way. The analysis should allow the user to prepare a report of specific topic. The web app should give results in high performance and updated data up to 24 hours. 
