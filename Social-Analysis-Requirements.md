@@ -78,7 +78,7 @@ The application must display the most mentioned accounts when user search for ha
 In this version the application haven't to display the top users (influencers) who tweet regarding specific topic  and have the biggest number of retweets and replies for their posts. 
  
 
-* **All users**
+* **All mentioned users**
 The application should display all users engaged in specific search criteria.
 The returned data should have the following info:
 1. user image, name and username
